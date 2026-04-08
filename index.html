@@ -23,13 +23,13 @@
 
 <h2>রেজিস্ট্রেশন ফর্ম</h2>
 
-<input id="nam" placeholder="নাম">
+<input id="nam" placeholder="নাম" required>
 <input id="father" placeholder="পিতার নাম">
 <input id="village" placeholder="গ্রাম">
 <br>
 
 <label>জন্মতারিখ</label>
-<input id="dob" type="date">
+<input id="dob" placeholder="date-month-year">
 <br>
 <label for="passyear">পাস বছর</label>
 
@@ -64,6 +64,7 @@
     <option>Farmer</option>
     <option>Civil constructor</option>
     <option>Businessman</option>
+    <option>Job Holder</option>
     <option>Other</option>
 </select>
 <br>
@@ -77,11 +78,11 @@
     <option>DBBL Bank(1031031343804)</option>
 </select>
 
-<input id="phone" placeholder="মোবাইল নাম্বার">
+<input id="phone" placeholder="মোবাইল নাম্বার" required>
 <input id="transaction" placeholder="Transaction ID">
 <input id="email" placeholder="Email">
 
-<button onclick="submitForm()">Submit</button>
+<button id="submitBtn" onclick="submitForm()">Submit</button>
 
 </div>
 
@@ -108,7 +109,7 @@
 <script>
   let yearSelect = document.getElementById("passyear");
 
-  for (let i = 2025; i >= 2000; i--) {
+  for (let i = 2026; i >= 1988; i--) {
     let option = document.createElement("option");
     option.value = i;
     option.text = i;
